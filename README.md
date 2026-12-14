@@ -5,6 +5,25 @@
 
 **Capstone Project | Future-Ready Industry-Led Digital Transformation**
 
+> **Status:** capstone proposal. This repository holds the concept, business model and operating model; implementation is in progress and code will be added as it is built.
+
+## Contents
+
+- [Next-Generation Orchestrated Vision for AI](#next-generation-orchestrated-vision-for-ai)
+- [1. Project Overview](#1-project-overview)
+- [2. Industry Context and Transformation Imperative](#2-industry-context-and-transformation-imperative)
+- [3. Project Vision](#3-project-vision)
+- [4. Project Objectives](#4-project-objectives)
+- [5. Business Model Canvas](#5-business-model-canvas)
+- [6. Proposed Conceptual Operating Model](#6-proposed-conceptual-operating-model)
+- [7. Human-in-the-Loop Governance](#7-human-in-the-loop-governance)
+- [8. Strategic Direction](#8-strategic-direction)
+- [9. Capstone Scope and Milestones](#9-capstone-scope-and-milestones)
+- [10. Research and Strategic Approach](#10-research-and-strategic-approach)
+- [11. Project Team](#11-project-team)
+- [12. Project Management](#12-project-management)
+- [13. Expected Outcomes](#13-expected-outcomes)
+
 ---
 
 ## 1. Project Overview
